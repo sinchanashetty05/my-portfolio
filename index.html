@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinchana Shetty | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fbfaff;--card:#fff;--ink:#1d1736;--mute:#5d5778;--acc:#5b35d5;--soft:#ece6ff;--line:#ded8f0;--band:#2a1766;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#120e22;--card:#1b1533;--ink:#f1eeff;--mute:#b4adcf;--acc:#b39bff;--soft:#2a2150;--line:#332a5a;--band:#2a1766}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Manrope,system-ui,sans-serif}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 16px}
+h1{font-size:clamp(2.6rem,9vw,5rem)}h2{font-size:2rem}h3{margin:0 0 6px;font-size:1.1rem}
+.w{max-width:960px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;background:var(--band);z-index:2}
+nav .w{display:flex;flex-wrap:wrap;gap:18px;padding-top:14px;padding-bottom:14px}
+nav a{color:var(--on);text-decoration:none;font-weight:600;font-size:.95rem}
+header{background:linear-gradient(135deg,#2a1766,#6a3fe0 70%,#b0489c);color:var(--on);padding:70px 0 80px}
+.av{width:104px;height:104px;border-radius:50%;background:#fff;color:#2a1766;display:grid;place-items:center;font:600 2.4rem Fraunces,serif;margin-bottom:24px}
+header p{max-width:34em;font-size:1.15rem}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:12px 24px;border-radius:40px;border:2px solid #fff;background:#fff;color:#2a1766;font:800 1rem Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.alt{background:transparent;color:#fff}
+section{padding:60px 0;scroll-margin-top:50px}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.c p,.c ul{color:var(--mute);margin:0}.c ul{padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--soft);padding:8px 18px;border-radius:30px;font-weight:600}
+a{color:var(--acc)}a:focus-visible,button:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+footer{background:var(--band);color:var(--on);padding:50px 0}footer a{color:#fff}
+@media print{nav,.btn{display:none}header,footer{background:none;color:#000;padding:10px 0}footer a{color:#000}body{background:#fff;color:#000;font-size:12px}section{padding:10px 0}h1{font-size:2rem}}
+header{position:relative;overflow:hidden}header::after{content:"";position:absolute;right:-90px;top:-70px;width:360px;height:360px;border-radius:50%;border:48px solid rgba(255,255,255,.12)}header .w{position:relative;z-index:1}
+.av{box-shadow:0 0 0 8px rgba(255,255,255,.2)}h2::after{content:"";display:block;width:56px;height:5px;border-radius:5px;margin-top:8px;background:linear-gradient(90deg,#6a3fe0,#b0489c)}
+.c{border-top:5px solid var(--acc);box-shadow:0 12px 30px rgba(60,30,140,.12);transition:transform .2s}.c:hover{transform:translateY(-4px)}nav .w{justify-content:center}
+#resume{background:var(--soft);text-align:center}#resume h2::after{margin-left:auto;margin-right:auto}#resume .btn{background:var(--band);border-color:var(--band);color:#fff}
+@media(prefers-reduced-motion:reduce){.c{transition:none}html{scroll-behavior:auto}}
+@media print{#resume,header::after{display:none}.c{box-shadow:none}}
+summary{list-style:none}summary::-webkit-details-marker{display:none}#resume summary.btn{background:var(--band);border-color:var(--band);color:#fff}.doc{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;margin:20px 0}
+</style>
+</head>
+<body>
+<nav><div class="w"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a><a href="#resume">Resume</a></div></nav>
+<header><div class="w">
+<div class="av">SS</div>
+<h1>Sinchana Shetty</h1>
+<p>BCA student learning Linux and AWS cloud, one working project at a time.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#resume">My resume</a>
+</div></header>
+<section id="about"><div class="w"><h2>About me</h2>
+<p>I am a BCA student who enjoys learning by building. I have practised hosting a website on a Linux server in AWS and backing it up safely. I am looking for an internship or entry-level role in cloud or web technology.</p></div></section>
+<section id="skills"><div class="w"><h2>Skills</h2>
+<div class="chips"><span>AWS EC2</span><span>AWS IAM</span><span>Amazon S3</span><span>AWS CLI</span><span>Linux</span><span>Nginx</span><span>Software engineering</span></div></div></section>
+<section id="projects"><div class="w"><h2>Projects</h2><div class="g">
+<div class="c"><h3>Student portal on AWS</h3><p>Enlivo Academy project</p><ul><li>Hosted the page with Nginx on an EC2 Linux server.</li><li>Gave the server S3 access with an IAM role.</li><li>Backed up the site, restored it and checked the files.</li></ul></div>
+<div class="c"><h3>Personal portfolio</h3><p>A responsive website built with HTML and CSS to present my skills, projects and resume.</p></div>
+</div></div></section>
+<section id="education"><div class="w"><h2>Education</h2>
+<div class="c"><h3>Bachelor of Computer Applications (BCA)</h3><p>Dr. B. B. Hegde First Grade College, Kundapura<br>Expected year of passing: 2027</p></div></div></section>
+<footer id="contact"><div class="w"><h2>Contact me</h2>
+<p>Email: <a href="mailto:sinchanashetty577@gmail.com">sinchanashetty577@gmail.com</a><br>GitHub: <a href="https://github.com/sinchanashetty05">github.com/sinchanashetty05</a></p></div></footer>
+<section id="resume"><div class="w"><h2>My resume</h2><details><summary class="btn">View my resume</summary><div class="doc"><h3>Sinchana Shetty</h3><p>sinchanashetty577@gmail.com<br>github.com/sinchanashetty05</p><h3>About me</h3>
+<p>I am a BCA student who enjoys learning by building. I have practised hosting a website on a Linux server in AWS and backing it up safely. I am looking for an internship or entry-level role in cloud or web technology.</p><h3>Skills</h3>
+<div class="chips"><span>AWS EC2</span><span>AWS IAM</span><span>Amazon S3</span><span>AWS CLI</span><span>Linux</span><span>Nginx</span><span>Software engineering</span></div><h3>Projects</h3><div class="g">
+<div class="c"><h3>Student portal on AWS</h3><p>Enlivo Academy project</p><ul><li>Hosted the page with Nginx on an EC2 Linux server.</li><li>Gave the server S3 access with an IAM role.</li><li>Backed up the site, restored it and checked the files.</li></ul></div>
+<div class="c"><h3>Personal portfolio</h3><p>A responsive website built with HTML and CSS to present my skills, projects and resume.</p></div>
+</div><h3>Education</h3>
+<div class="c"><h3>Bachelor of Computer Applications (BCA)</h3><p>Dr. B. B. Hegde First Grade College, Kundapura<br>Expected year of passing: 2027</p></div></div></details><a class="btn" download="Sinchana_Shetty_Resume.pdf" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9naXRodWIuY29tL3NpbmNoYW5hc2hldHR5MDUpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMTE0LjY4IDY5My44ODk4IDI3NC4yMSA3MDUuODg5OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNSAwIG9iago8PAovQW5ub3RzIFsgNCAwIFIgXSAvQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAKICAvVHJhbnMgPDwKCj4+IC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgOCAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0F1dGhvciAoXChhbm9ueW1vdXNcKSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MTIyOTEyMTE1MyswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MTIyOTEyMTE1MyswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoU2luY2hhbmEgU2hldHR5IFJlc3VtZSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgNSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMTAzMQo+PgpzdHJlYW0KR2F0PSo5bG8jQiZBQDcubSNjQXFfOF8jYTwnazteQyFvU25GRioxP2ZTY2syOD9PM2NuXD1OYkw2L1QiL0hgbTlRRi0sSjUudDUsZCYwW3RKKCJrQmZiLiVFIzd1UW0+WEsocSwkODBmQFg3VkMuK21yLWEiV08qPzV1YU0zXkYuJV5TKDBDM1pDMjlVT3NLbSdnYEpEOmdyUGgianMsKSQ3SjRfUTVPY1cwJTVERCMiYUJzZiNQIy1MI2lQIUgrbzliXlg7NClLNWc8NEs8U2NMYW4xITpTakRPVTRwLDtxJSZGLFk5TTchWlxEamY/ISUnTGhyQ0ElR1dsZktxaEVpO1lTdFxGTyU9SSJBZWZLMC4mMz5eWWonaUAtUyU4J0cmJypea1xRZTlvQz8namNFcCZ0SU1lWSpRcy5mWzcrVVchWDFIZG5HXExqaEg0KigwWz5edEJ1SWU4KlJwPlNOVEZLbUxUQ28mVGgpZjFLVF40LyNXZEA4OWAhbyFeLVZaUFpqJDtmVFpnP2M0TmVaYydgYVFXKDY+WEg5cCY1KDJGYjcvJlstdEQnYyM1PlZfZ2BlLjxzKjAqPV1LNj5qKkdYTlxiTyZoSVoxT0FFYFt0LjkocSluMl1CSTEoLi02Zkg5JS1nJUE1UHV1bi5PcGNPanMmXF5jTjcnUHM/Lzc/UVdJIUtIaGdPMGVLMTYuXisyOWpWcHRvYSZ1M1c4VWJZJjlQYSJiVHE3W2FOMkY8a01nPHMvYkxxIlNQIVJcYVI5czcuVSg2MmM7JXAuXVsqYyNhP1pSaEE+KjVPSG8xUztZZVBmI2dnPjRXRlVhZmRyQzZIN0YwS0BRUjJkNSRIQzBUZVctR3Q9LS1bX0pGRiYvZEJBXG8+I2wxRDxnT0ZsQD1SJilATzomWFtuJ2c6dCw9Tmgubis7cDspUldxSyNBMyVMaW9yTFZTbW47cDVlJGYtM1ZKTEJGMiM/QnVdSEhuJ29gZyNDUyhtX2YuYGFWbSVVN2osKS1FPyUwbEE5VFsqb2o1Pis3PF8xSVFuIk41cCkuYWhyNmVVVG1HPylLZDFTT089NC88ayEibCJlJ1UoS0NIW2dFZUUnb2wvWCJRZWswbmhDUmhNT29PYCZNImZRUnVqci5KVVlITj5Wby1BJXBEQGpSRHA5cjlfPWQ6YmNRIyRtT0tuI1RTYyhzJmZvQzE5ZS1UcWhPMV5ETUtrJVtncTFgS2gnUUBfJyJMMFI3P0NocEcsMSZQL0tVakkoQ15ERThNI2JTWGMoPSJlSlBDYSpsM0hqQFMscjhTJlJkRkdpKChWX2ElXzxUOk5DOFAsMS4qXHBxJVVccDMuP3U9KjtvbjlXLiUvfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUwNCAwMDAwMCBuIAowMDAwMDAwNzI1IDAwMDAwIG4gCjAwMDAwMDA3OTMgMDAwMDAgbiAKMDAwMDAwMTA4MiAwMDAwMCBuIAowMDAwMDAxMTQxIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDE3ODI5MDcyZjM0ZTg1NGIwNmJjNjk1MmE4N2RjZTY5PjwxNzgyOTA3MmYzNGU4NTRiMDZiYzY5NTJhODdkY2U2OT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAwIFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjIyNjMKJSVFT0YK">Download resume</a></div></section>
+</body>
+</html>
